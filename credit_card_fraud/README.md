@@ -238,6 +238,8 @@ SMOTE improved fraud detection but reduced Precision.
 Dropout Regularisation produced the best balanced model.
 Hyperparameter tuning did not outperform the original Dropout architecture.
 
+The Dropout Neural Network (Model 5) was selected as the final model. It achieved a Precision of 88.5%, Recall of 72.6%, F1-score of 79.8%, and AUC of 0.915. Although Class Weight and SMOTE-based models achieved higher Recall, they produced significantly more false positives. The selected model provided the best overall balance between fraud detection capability and false-alarm rate.
+
 Technologies Used
 
 Python
