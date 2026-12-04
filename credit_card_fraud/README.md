@@ -23,7 +23,6 @@ Target	Class
 Fraud Cases	492
 
 •	Data Cleaning
-Step	Result
 Duplicate Records Found	1,081
 Records After Cleaning	283,726
 
@@ -31,7 +30,8 @@ Records After Cleaning	283,726
 Class	Percentage
 Legitimate	99.83%
 Fraud	0.17%
-•	The dataset is highly imbalanced.
+
+The dataset is highly imbalanced.
 
 Exploratory Data Analysis
 
